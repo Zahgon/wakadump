@@ -19,16 +19,7 @@ from .compat import import_module
 
 
 def check_output(ctx, param, value):
-    if value == 'keen.io':
-        ctx.params['project_id'] = click.prompt('keen.io Project ID',
-                                                type=click.STRING)
-        ctx.params['write_key'] = click.prompt('keen.io project Write Key',
-                                               type=click.STRING,
-                                               hide_input=True)
-    elif value == 'csv':
-        ctx.params['output_file'] = click.prompt('Output csv file',
-                                                type=click.Path())
-    return value
+    pass
 
 
 def make_module_name(module_name):
